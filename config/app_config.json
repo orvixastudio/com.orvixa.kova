@@ -5,7 +5,7 @@
     "privacy_policy_url": "https://orvixa-studio.blogspot.com/p/privacy-policy-kova-ai-prompts-tech.html",
     "json_posts_url": "https://raw.githubusercontent.com/orvixastudio/com.orvixa.kova/main/config/posts.json",
     "dummy_json_posts_url": "https://raw.githubusercontent.com/orvixastudio/com.orvixa.kova/main/config/posts_dummy.json",
-    "dummy_version_code": 0,
+    "dummy_version_code": 1,
     "email_feedback_and_report": "support.orvixastudio@gmail.com",
     "webview_cache": true,
     "post_list_in_large_style": false,
