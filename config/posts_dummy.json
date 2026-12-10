@@ -1,0 +1,154 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "category": "AI Prompts",
+      "title": "Cinematic Portrait Prompt Templates for AI Image Tools",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/cinematic-portrait-prompt-templates-for-ai-image-tools.webp",
+      "content": "<p>Creating realistic portraits with AI image generators depends heavily on describing lighting, lens choice, and framing clearly. Use these structured templates as a starting point and swap the bracketed details to match your subject.</p><p><b>Template 1: Golden Hour Editorial Portrait</b><br>Subject: [Portrait of a young creative designer standing on a city rooftop]. Lighting: warm golden hour sunlight from the side with soft rim lighting. Camera: 85mm prime lens, shallow depth of field, natural skin texture, crisp eye focus, subtle film grain, editorial magazine photography.</p><p><b>Template 2: Minimalist Studio Headshot</b><br>Subject: [Professional headshot of a software engineer wearing a dark blazer]. Background: smooth neutral charcoal studio backdrop. Lighting: softbox key light at 45 degrees with gentle fill light. Style: sharp focus, balanced exposure, clean commercial photography, high resolution.</p><p><b>Template 3: Moody Neon Street Portrait</b><br>Subject: [Candid portrait in a rainy evening street]. Lighting: reflective cyan and amber city lights, atmospheric bokeh in the background. Camera: 50mm lens, cinematic color grading, natural expression, photorealistic detail.</p><p><b>Quick Tip:</b> Keep one primary lighting direction per prompt. Combining too many conflicting light styles often produces unnatural shadows.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Editorial cinematic portrait photography of a young creative designer on a city rooftop at golden hour, warm sunlit rim lighting, shallow depth of field, 85mm lens bokeh, modern tech magazine thumbnail aesthetic, high contrast, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 2,
+      "category": "AI Prompts",
+      "title": "AI Video Prompt Guide: Camera Motion & Lighting Control",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/ai-video-prompt-guide-camera-motion-&-lighting-control.webp",
+      "content": "<p>Text-to-video and image-to-video AI models respond best when you separate the scene description from the camera movement. Follow this four-part formula to produce smoother, more coherent short clips.</p><p><b>1. Subject &amp; Action</b><br>Describe a single clear movement rather than multiple complex actions. Example: \"A barista slowly pours steamed milk into a ceramic cup while gentle steam rises.\"</p><p><b>2. Camera Movement</b><br>Specify one steady motion such as slow dolly-in, smooth pan left, gentle orbit shot, or locked tripod frame. Avoid combining fast zooms with rapid pans.</p><p><b>3. Environment &amp; Lighting</b><br>Anchor the mood with concrete visual cues: soft morning window light, warm cafe interior, shallow background blur, and subtle dust particles in the air.</p><p><b>4. Style &amp; Pacing</b><br>Finish with pacing cues such as natural slow motion, 24fps cinematic look, steady handheld feel, and consistent color tone.</p><p><b>Ready-to-Use Example:</b><br>\"Slow dolly-in shot of a modern desk workspace at sunrise, warm sunlight streaming across a laptop and notebook, gentle dust motes floating in the air, shallow depth of field, smooth cinematic motion, natural colors.\"</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Sleek minimalist studio scene of a modern mirrorless cinema camera on a smooth motorized dolly slider filming a warmly lit creative desk workspace at sunrise, subtle glowing cyan and amber light accents, shallow depth of field, ultra-clean editorial photography, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 3,
+      "category": "AI Prompts",
+      "title": "Clean Studio Product Photography AI Prompt Pack",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/clean-studio-product-photography-ai-prompt-pack.webp",
+      "content": "<p>Whether you are designing mockups for an online store or testing visual branding concepts, structured product prompts help keep lighting and surfaces clean and consistent.</p><p><b>Prompt 1: Minimalist Pedestal Shot</b><br>A sleek [matte black wireless headphone] resting on a travertine stone pedestal, soft diffused daylight from the left, subtle natural shadows, warm off-white seamless backdrop, commercial product photography, crisp macro texture, ultra-clean composition.</p><p><b>Prompt 2: Top-Down Flat Lay</b><br>Overhead flat-lay arrangement of [a ceramic coffee mug, leather notebook, and fountain pen] on a light oak wooden desk, balanced geometric spacing, soft window lighting, minimal aesthetic, sharp focus across the entire frame.</p><p><b>Prompt 3: Dynamic Splash &amp; Freshness</b><br>Studio hero shot of [a frosted glass skincare bottle] surrounded by clean water droplets on a reflective acrylic surface, crisp high-key studio lighting, fresh translucent highlights, commercial advertising style.</p><p><b>Best Practice:</b> Mention the surface material (matte stone, brushed aluminum, natural linen) to give the AI realistic reflections and shadows.</p>",
+      "video": "",
+      "rewarded": true,
+      "prompt": "Minimalist commercial studio product photography of matte black wireless headphones resting on a beige travertine stone pedestal, soft diffused daylight from the left, crisp shadows, clean warm off-white backdrop, ultra-sharp macro texture, no text, no brand logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 4,
+      "category": "AI Workflows",
+      "title": "How to Write Structured Prompts for Consistent Results",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/how-to-write-structured-prompts-for-consistent-results.webp",
+      "content": "<p>Vague prompts lead to generic answers. By giving an AI assistant clear context, constraints, and an expected output format, you can cut editing time in half and get reliable results on the first try.</p><p><b>Step 1: Define the Role</b><br>Tell the AI what perspective to use. For example: \"Act as a technical editor who explains software concepts in plain English.\"</p><p><b>Step 2: Provide Context &amp; Audience</b><br>Clarify who the output is for and what goal it serves: \"I am writing a short onboarding checklist for first-time remote workers.\"</p><p><b>Step 3: Set Clear Constraints</b><br>Specify length, tone, and boundaries. Example: \"Keep it under 250 words, use a practical and calm tone, and avoid marketing jargon.\"</p><p><b>Step 4: Specify the Output Format</b><br>Ask for bullet points, a numbered checklist, a comparison breakdown, or a step-by-step template so the result is immediately usable.</p><p><b>Step 5: Iterate with Targeted Follow-Ups</b><br>Instead of rewriting from scratch, ask for focused adjustments such as shortening paragraph two or adding concrete examples.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Minimalist 3D isometric tech illustration of glowing translucent glass prompt blocks arranging neatly into a structured flowchart with electric cyan and indigo-violet light accents on a deep midnight navy background (#0B1120), sleek modern SaaS aesthetic, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 5,
+      "category": "AI Workflows",
+      "title": "Using AI Assistants to Summarize Notes and Study Faster",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/using-ai-assistants-to-summarize-notes-and-study-faster.webp",
+      "content": "<p>Students and professionals deal with long articles, lecture notes, and PDF manuals every day. Turning raw notes into structured study guides is one of the highest-value ways to use modern AI tools.</p><p><b>Workflow 1: Key Concept Extraction</b><br>Paste your class or meeting notes and use this prompt: \"Summarize these notes into 5 core takeaways, list any key definitions, and highlight 3 action items I should review next.\"</p><p><b>Workflow 2: Active Recall Flashcards</b><br>Instead of rereading passively, generate self-test questions: \"Turn the following study notes into 10 concise question-and-answer flashcards focused on concepts I am most likely to mix up.\"</p><p><b>Workflow 3: Plain-Language Explanations</b><br>When stuck on a dense topic, ask: \"Explain this concept in three short paragraphs using an everyday analogy, then give one real-world example.\"</p><p><b>Accuracy Reminder:</b> Always cross-check dates, formulas, and technical definitions against your original textbook or primary source material.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Clean modern overhead photography of a minimalist study desk with a sleek tablet displaying abstract geometric note diagrams, open notebook, metallic pen, and warm desk lamp light, calm productivity aesthetic, sharp focus, no readable text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 6,
+      "category": "AI Workflows",
+      "title": "10 Essential Photography & Style Modifiers for AI Prompts",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/10-essential-photography-&-style-modifiers-for-ai-prompts.webp",
+      "content": "<p>Adding concise visual modifiers to the end of your AI image prompts helps control mood, sharpness, and color palette without writing overly long paragraphs.</p><p><b>1. Shallow Depth of Field</b><br>Keeps the main subject crisp while softly blurring the foreground and background.</p><p><b>2. Soft Diffused Lighting</b><br>Eliminates harsh shadows and creates natural, flattering illumination similar to an overcast sky or studio softbox.</p><p><b>3. 35mm Documentary Style</b><br>Produces candid, natural framing with balanced wide context rather than an overly staged studio look.</p><p><b>4. Macro Close-Up Detail</b><br>Brings out fine textures such as fabric weaves, water droplets, or brushed metal surfaces.</p><p><b>5. Golden Hour Rim Light</b><br>Adds a warm, glowing edge around subjects photographed near sunrise or sunset.</p><p><b>6. Minimalist High-Key Composition</b><br>Uses bright tones, clean negative space, and simple geometry for modern editorial visuals.</p><p><b>7. Natural Film Grain &amp; Muted Colors</b><br>Softens overly glossy digital textures and creates a classic analog photography feel.</p><p><b>8. Wide-Angle Architectural Framing</b><br>Emphasizes scale, symmetry, and leading lines in interiors and landscapes.</p><p><b>9. Dramatic Chiaroscuro Contrast</b><br>Balances deep shadows with focused directional highlights for artistic portraits.</p><p><b>10. Isometric Clean Illustration</b><br>Ideal for UI concepts, icons, and structured 3D explainer graphics.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Artistic flat-lay studio photograph of sleek black camera lenses, glass light prisms casting subtle cyan and violet light refractions on a dark matte slate surface, dramatic soft lighting, modern photography guide aesthetic, no text, no brand logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 7,
+      "category": "Productivity",
+      "title": "How to Transfer Large Files Offline Over Local Wi-Fi",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/how-to-transfer-large-files-offline-over-local-wi-fi.webp",
+      "content": "<p>Sending high-resolution videos, photo folders, or project archives between your smartphone and computer does not require uploading everything to cloud storage or paying for extra mobile data.</p><p><b>Why Local Wi-Fi Transfer Is Better</b><br>Local network transfer tools move files directly between devices connected to the same Wi-Fi router or mobile hotspot. Transfers run at local network speeds, keep original image and video quality intact, and keep private files off external servers.</p><p><b>Step-by-Step Setup</b><br>1. Connect both your phone and laptop (or second phone) to the exact same Wi-Fi network.<br>2. Open a cross-platform local transfer utility or built-in nearby sharing feature on both devices.<br>3. Select the photos, documents, or folders you want to send.<br>4. Tap the receiving device name and accept the transfer prompt.</p><p><b>Troubleshooting Tips</b><br>If devices cannot see each other, temporarily check whether a VPN or guest Wi-Fi isolation mode is active. On the go without a router, turning on one phone's personal hotspot creates a fast local bridge between devices even without cellular data enabled.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Sleek minimalist 3D tech visualization of a modern smartphone and slim laptop connected by glowing cyan light waves transferring abstract geometric data cubes over local Wi-Fi on a deep navy studio surface, clean modern editorial style, no text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 8,
+      "category": "Productivity",
+      "title": "Smart Smartphone Storage Cleanup: Reclaim Space Safely",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/smart-smartphone-storage-cleanup-reclaim-space-safely.webp",
+      "content": "<p>When your phone storage approaches full capacity, system updates fail, camera saves slow down, and apps may crash. You can free up gigabytes safely in a few minutes without deleting important memories.</p><p><b>Step 1: Review Large Video Files First</b><br>Open your device's built-in file manager and sort videos by size. Long 4K recordings and screen captures often take up more space than thousands of photos combined.</p><p><b>Step 2: Clean Messaging App Media Folders</b><br>Group chats accumulate duplicate memes, forwarded clips, and voice notes. Use each messaging app's internal Storage Usage menu to delete oversized chat media selectively.</p><p><b>Step 3: Clear Temporary App Cache</b><br>Browsers, social media feeds, and streaming apps store hundreds of megabytes of temporary cache files. Clearing cache (not app data) frees space without signing you out.</p><p><b>Step 4: Audit Downloads &amp; Unused Apps</b><br>Check your Downloads folder for old PDFs, ZIP archives, and duplicate documents, then uninstall apps you have not opened in the past three months.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Minimalist 3D render of a translucent modern smartphone outline with glowing cyan storage bars clearing neatly into clean floating geometric tiles, deep midnight navy and soft teal color palette, crisp SaaS tech aesthetic, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 9,
+      "category": "Productivity",
+      "title": "Master Voice Typing & Keyboard Shortcuts for Faster Writing",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/master-voice-typing-&-keyboard-shortcuts-for-faster-writing.webp",
+      "content": "<p>Most smartphone users spend hours typing messages, emails, and notes using only basic tapping. Turning on a few built-in keyboard features can dramatically speed up everyday writing.</p><p><b>1. Spacebar Cursor Control</b><br>Instead of tapping repeatedly to fix a typo in the middle of a word, slide your finger gently left or right across the spacebar to move the text cursor with precision.</p><p><b>2. Swipe-to-Delete Whole Words</b><br>Press and slide left from the backspace key to highlight and delete multiple words or an entire sentence in one smooth gesture.</p><p><b>3. Voice Dictation for Drafts</b><br>Tap the microphone key to speak emails, reminders, or meeting notes naturally. Modern speech-to-text handles punctuation commands like \"comma,\" \"period,\" and \"new paragraph\" smoothly.</p><p><b>4. Personal Text Shortcuts</b><br>Open your keyboard's Personal Dictionary settings and create short triggers—for example, typing \"@@\" to expand into your full email address or \"addr\" for your shipping address.</p><p><b>5. Pinned Clipboard Snippets</b><br>Enable clipboard history and pin frequently pasted templates, links, or AI prompt prefixes so they stay one tap away.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Close-up modern lifestyle photograph of hands typing effortlessly on a sleek dark smartphone with a subtle glowing holographic soundwave hovering softly above the screen, clean minimalist desk bokeh background, warm and cyan lighting accents, no text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 10,
+      "category": "Security & Privacy",
+      "title": "Public Wi-Fi Safety Checklist: Protect Your Mobile Data",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/public-wi-fi-safety-checklist-protect-your-mobile-data.webp",
+      "content": "<p>Free Wi-Fi in cafes, airports, and hotels is convenient, but shared networks carry higher risks of traffic interception and spoofed hotspots. Follow this practical checklist whenever you connect away from home.</p><p><b>1. Verify the Exact Network Name</b><br>Ask staff for the official SSID before connecting. Attackers sometimes create lookalike open networks with names like \"Free_Airport_WiFi\" to capture login activity.</p><p><b>2. Turn Off Auto-Connect for Open Networks</b><br>In your Wi-Fi preferences, disable automatic reconnection to open hotspots so your device does not silently join untrusted networks as you walk by.</p><p><b>3. Check for HTTPS &amp; Use Private DNS</b><br>Make sure websites show a secure HTTPS connection before entering credentials. Enabling Private DNS (DNS-over-TLS) in your Android network settings adds an extra layer of encryption to domain lookups.</p><p><b>4. Use a Trusted Encrypted VPN for Sensitive Tasks</b><br>When checking work email or accessing cloud dashboards on public Wi-Fi, route traffic through a reputable, audited VPN service—or switch temporarily to your mobile cellular data for banking transactions.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Minimalist 3D cybersecurity illustration of a sleek glowing cyan digital shield protecting a Wi-Fi signal emblem hovering above a modern smartphone in a dimly lit cafe bokeh setting, deep midnight navy tones, clean tech editorial style, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 11,
+      "category": "Security & Privacy",
+      "title": "How to Manage Passkeys and Strong Passwords on Mobile",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/how-to-manage-passkeys-and-strong-passwords-on-mobile.webp",
+      "content": "<p>Reusing the same password across multiple apps is the most common cause of account takeovers. Modern password managers and passkeys make strong security much easier than memorizing complex strings.</p><p><b>Why Unique Passwords Matter</b><br>If one website suffers a data breach, automated scripts immediately test those leaked email-and-password pairs on email, shopping, and cloud accounts. Using a unique password for every service isolates any single breach.</p><p><b>Switch to Passkeys Where Available</b><br>Passkeys replace typed passwords with cryptographic keys protected by your phone's fingerprint or face unlock. Because passkeys are tied to the authentic website domain, they are resistant to phishing links.</p><p><b>3-Step Security Upgrade</b><br>1. Enable your device's built-in password manager or a trusted open-source encrypted vault.<br>2. Run a Password Checkup to identify reused or weak logins, starting with your primary email account.<br>3. Turn on two-factor authentication (2FA) using an authenticator app rather than relying solely on SMS codes.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Futuristic minimalist 3D render of a translucent frosted glass padlock merged with a glowing cyan biometric fingerprint key floating over a deep midnight navy gradient background, modern digital security aesthetic, ultra-sharp lighting, no text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 12,
+      "category": "Security & Privacy",
+      "title": "Auditing App Permissions: Keep Your Device Private",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/auditing-app-permissions-keep-your-device-private.webp",
+      "content": "<p>Over time, installed apps accumulate access to your camera, microphone, location, and contacts—even when those permissions are no longer necessary. A five-minute monthly audit keeps your privacy under control.</p><p><b>Step 1: Open the Privacy Dashboard</b><br>Go to Settings &gt; Security &amp; Privacy &gt; Privacy Dashboard to see a 24-hour timeline showing exactly which apps accessed your location, camera, or microphone.</p><p><b>Step 2: Switch Location to \"While Using the App\"</b><br>Very few apps legitimately need background \"Allow all the time\" location access. Change shopping, weather, and social apps to \"Only while using\" and enable \"Approximate location\" when exact GPS coordinates are unnecessary.</p><p><b>Step 3: Review Sensitive Background Access</b><br>Check Special App Access for Notification Access, Display Over Other Apps, and Accessibility Services. Revoke permissions for any utility you no longer actively use.</p><p><b>Step 4: Enable Auto-Revoke for Unused Apps</b><br>Ensure \"Pause app activity if unused\" is enabled so Android automatically strips permissions and clears temporary files for apps you forget about.</p>",
+      "video": "",
+      "rewarded": true,
+      "prompt": "Clean modern 3D tech illustration of sleek toggle switches and glowing cyan privacy shield icons floating in isometric perspective above a minimalist dark smartphone silhouette, deep navy and violet lighting, crisp SaaS editorial style, no text, no watermark, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 13,
+      "category": "Device & Camera Tips",
+      "title": "Extend Smartphone Battery Lifespan with Smart Charging Habits",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/extend-smartphone-battery-lifespan-with-smart-charging-habits.webp",
+      "content": "<p>Lithium-ion smartphone batteries naturally degrade over hundreds of charge cycles, but everyday temperature and charging habits play a major role in how quickly battery capacity drops.</p><p><b>1. Aim for the 20% to 80% Sweet Spot</b><br>Keeping a battery between 20% and 80% reduces chemical stress compared to regularly draining it to 0% or holding it at 100% overnight. Many modern phones include an \"Adaptive Charging\" or \"80% Charge Limit\" toggle in Battery settings.</p><p><b>2. Avoid Excess Heat While Charging</b><br>Heat is the fastest accelerator of battery wear. Avoid heavy 3D gaming, video rendering, or leaving your phone on a sunny car dashboard while fast-charging.</p><p><b>3. Use Certified Chargers &amp; Cables</b><br>Poorly regulated adapters can deliver unstable voltage and extra heat. Stick to USB-PD certified chargers that match your device's supported wattage.</p><p><b>4. Trim Background Drain</b><br>Check Battery Usage in Settings to spot apps running heavily in the background, lower screen timeout to 30–60 seconds, and enable Dark Mode on AMOLED screens to reduce display power draw.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Sleek studio macro photograph of a modern dark smartphone charging cleanly on a minimalist matte wireless charging pad with a soft emerald-cyan ambient glow ring on a dark oak desk, calm tech editorial aesthetic, no text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 14,
+      "category": "Device & Camera Tips",
+      "title": "Manual Camera Controls Explained: ISO, Shutter & Focus",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/manual-camera-controls-explained-iso-shutter-&-focus.webp",
+      "content": "<p>Auto mode works well in bright daylight, but learning three basic controls in your camera's Pro or Manual mode lets you capture cleaner night shots, crisp motion, and natural colors.</p><p><b>1. ISO (Light Sensitivity)</b><br>Lower ISO values (50–200) produce the cleanest, sharpest photos with minimal digital noise. Raise ISO only in dim lighting when you cannot slow down the shutter any further.</p><p><b>2. Shutter Speed (Motion Control)</b><br>Shutter speed controls how long the sensor collects light. Use a fast shutter (1/500s or faster) to freeze pets, sports, or moving cars. Use a slower shutter (1/15s to 2s) on a tripod to capture smooth waterfalls or evening light trails.</p><p><b>3. White Balance &amp; Manual Focus</b><br>Indoor bulbs can make photos look overly orange or green; adjusting White Balance (Kelvin) restores accurate skin tones. For close-up macro shots, switch to Manual Focus and enable focus peaking if supported.</p><p><b>4. Turn On Composition Grids</b><br>Enable the 3x3 Rule of Thirds grid and level indicator in camera settings to keep horizons straight and subjects balanced before you press the shutter.</p>",
+      "video": "",
+      "rewarded": false,
+      "prompt": "Close-up editorial photograph of a smartphone mounted on a compact tabletop tripod capturing evening city light trails with crisp reflections on the glass lens, shallow depth of field, cinematic navy and amber tones, no text, no logos, 3:2 landscape aspect ratio."
+    },
+    {
+      "id": 15,
+      "category": "Device & Camera Tips",
+      "title": "Minimalist Home Screen Setup: Launchers, Icons & Dark Mode",
+      "image": "https://cdn.jsdelivr.net/gh/orvixastudio/com.orvixa.kova@main/images/minimalist-home-screen-setup-launchers-icons-&-dark-mode.webp",
+      "content": "<p>A cluttered home screen full of notification badges and scattered folders adds unnecessary friction every time you unlock your phone. A clean minimalist setup improves focus and makes your device feel faster.</p><p><b>Step 1: Keep Only Daily Essentials on Page One</b><br>Limit your primary home screen to the 6 to 8 apps you open every day—such as messaging, browser, camera, notes, and calendar. Move everything else into the app drawer or clean category folders.</p><p><b>Step 2: Use One Functional Widget</b><br>Instead of filling the screen with multiple competing widgets, pick a single high-utility widget like a clean clock-and-weather bar or today's task list.</p><p><b>Step 3: Unify Visual Style</b><br>Enable Material You themed icons or apply a cohesive minimalist icon pack paired with a calm, low-contrast wallpaper so text labels and status bar indicators remain effortless to read.</p><p><b>Step 4: Schedule Dark Mode &amp; Quiet Notifications</b><br>Set Dark Mode to activate automatically at sunset and turn off non-essential promotional notifications so your lock screen only shows alerts that actually matter.</p>",
+      "video": "",
+      "rewarded": true,
+      "prompt": "Minimalist aesthetic lifestyle photograph of a sleek frameless smartphone resting on a clean dark slate desk displaying an abstract dark-mode geometric wallpaper with subtle cyan accents, soft morning window shadows, ultra-clean composition, no text, no logos, 3:2 landscape aspect ratio."
+    }
+  ]
+}
